@@ -1,7 +1,7 @@
 ![Logo](https://raw.githubusercontent.com/quan-to/remote-signer/develop/logo/chevron-256.png)
 ## Basics
 
-* [Home](https://github.com/quan-to/remote-signer/wiki)
+* [Getting Started](https://github.com/quan-to/remote-signer/wiki)
 * [Creating a GPG Key](https://github.com/quan-to/remote-signer/wiki/Creating_GPG_Keys)
 * [Setting Up Keys](https://github.com/quan-to/remote-signer/wiki/SettingUp_keys)
 * [Unlocking Private Key](https://github.com/quan-to/remote-signer/wiki/Unlock_private_key)
@@ -16,4 +16,5 @@
 * [Cluster Mode](https://github.com/quan-to/remote-signer/wiki/Cluster_Mode)
 * [Quanto Agent](https://github.com/quan-to/remote-signer/wiki/Quanto_Agent)
 * [Vault Backend](https://github.com/quan-to/remote-signer/wiki/Vault_Backend)
+* [Contributing](https://github.com/quan-to/remote-signer/wiki/Contributing)
 
