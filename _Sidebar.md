@@ -1,6 +1,31 @@
 ![Logo](https://raw.githubusercontent.com/quan-to/remote-signer/agent-ui/logo/AgentUI.svg.png)
 ## Basics
+
 [Home](https://github.com/quan-to/remote-signer/wiki)
-[Setting Up Keys](https://github.com/quan-to/remote-signer/wiki/Setting_up_keys)
+
+[Setting Up Keys](https://github.com/quan-to/remote-signer/wiki/SettingUp_keys)
+
+[Creating a GPG Key](https://github.com/quan-to/remote-signer/wiki/Creating_GPG_Keys)
+
+[Unlocking Private Key](https://github.com/quan-to/remote-signer/wiki/Unlock_private_key)
+
+[Sign Data](https://github.com/quan-to/remote-signer/wiki/Sign_data)
+
+[Verifying Signatures](https://github.com/quan-to/remote-signer/wiki/Verifying_Signatures)
+
+[Encrypt Data](https://github.com/quan-to/remote-signer/wiki/Encrypt_data)
+
+[Decrypt Data](https://github.com/quan-to/remote-signer/wiki/Decrypt_data)
 
 ## Advanced
+
+[Building](https://github.com/quan-to/remote-signer/wiki/Building)
+
+[Cluster Mode](https://github.com/quan-to/remote-signer/wiki/Cluster_Mode)
+
+[Quanto Agent](https://github.com/quan-to/remote-signer/wiki/Quanto_Agent)
+
+[Vault Backend](https://github.com/quan-to/remote-signer/wiki/Vault_Backend)
+
+
+
