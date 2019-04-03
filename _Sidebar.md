@@ -17,5 +17,3 @@
 * [Quanto Agent](https://github.com/quan-to/remote-signer/wiki/Quanto_Agent)
 * [Vault Backend](https://github.com/quan-to/remote-signer/wiki/Vault_Backend)
 
-
-
