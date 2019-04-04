@@ -13,7 +13,7 @@
 ## Advanced
 
 * [Building](https://github.com/quan-to/remote-signer/wiki/Building)
-* [Cluster Mode](https://github.com/quan-to/remote-signer/wiki/Cluster_Mode)
+* [Cluster Mode](https://github.com/quan-to/remote-signer/wiki/Cluster-Mode)
 * [Quanto Agent](https://github.com/quan-to/remote-signer/wiki/Quanto_Agent)
 * [Vault Backend](https://github.com/quan-to/remote-signer/wiki/Vault_Backend)
 * [Contributing](https://github.com/quan-to/remote-signer/wiki/Contributing)
