@@ -23,12 +23,12 @@ kubectl create rolebinding pod-reader --clusterrole=view --serviceaccount=server
 
 Then they should be able to discover themselves and other nodes:
 ```
-2019-04-04T20:57:51Z| INFO| RemoteSigner | Remote Signer is now listening at 0.0.0.0:5100
-2019-04-04T20:57:51Z| INFO| Kubernetes   | Starting Kubernetes Routine
-2019-04-04T20:57:51Z| INFO| Kubernetes   | Kubernetes Namespace: remote-signer
-2019-04-04T20:57:51Z| INFO| Kubernetes   | Pod Hostname: server-5bb7f59794-jcphc
-2019-04-04T20:57:51Z| INFO| Kubernetes   | Pod ID: 4bea628e-571c-11e9-a7ec-468ba104692f
-2019-04-04T20:57:51Z| INFO| Kubernetes   | To avoid concurrency on cluster starting we're waiting 1 second plus some random time
-2019-04-04T20:57:51Z| INFO| Kubernetes   | The exact time is 4000 ms
-2019-04-04T20:57:55Z| INFO| Kubernetes   | Checking for other remote-signer nodes... 
+INFO| RemoteSigner | Remote Signer is now listening at 0.0.0.0:5100
+INFO| Kubernetes   | Starting Kubernetes Routine
+INFO| Kubernetes   | Kubernetes Namespace: remote-signer
+INFO| Kubernetes   | Pod Hostname: server-5bb7f59794-jcphc
+INFO| Kubernetes   | Pod ID: 4bea628e-571c-11e9-a7ec-468ba104692f
+INFO| Kubernetes   | To avoid concurrency on cluster starting we're waiting 1 second plus some random time
+INFO| Kubernetes   | The exact time is 4000 ms
+INFO| Kubernetes   | Checking for other remote-signer nodes... 
 ```
