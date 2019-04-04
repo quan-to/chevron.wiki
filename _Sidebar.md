@@ -2,7 +2,7 @@
 ## Basics
 
 * [Getting Started](https://github.com/quan-to/remote-signer/wiki)
-* [Creating a GPG Key](https://github.com/quan-to/remote-signer/wiki/Creating_GPG_Keys)
+* [Creating a GPG Key](https://github.com/quan-to/remote-signer/wiki/Creating-GPG-keys)
 * [Setting Up Keys](https://github.com/quan-to/remote-signer/wiki/SettingUp_keys)
 * [Unlocking Private Key](https://github.com/quan-to/remote-signer/wiki/Unlock_private_key)
 * [Sign Data](https://github.com/quan-to/remote-signer/wiki/Sign_data)
