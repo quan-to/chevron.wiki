@@ -23,6 +23,7 @@ kubectl create rolebinding pod-reader --clusterrole=view --serviceaccount=server
 
 Then they should be able to discover themselves and other nodes:
 ```
+...
 INFO| RemoteSigner   | Remote Signer is now listening at 0.0.0.0:5100
 INFO| Kubernetes     | Starting Kubernetes Routine
 INFO| Kubernetes     | Kubernetes Namespace: remote-signer
