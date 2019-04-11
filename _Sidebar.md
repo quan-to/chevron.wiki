@@ -5,7 +5,7 @@
 * [Creating a GPG Key](https://github.com/quan-to/remote-signer/wiki/Creating-GPG-keys)
 * [Setting Up Keys](https://github.com/quan-to/remote-signer/wiki/SettingUp_keys)
 * [Unlocking Private Key](https://github.com/quan-to/remote-signer/wiki/Unlock_private_key)
-* [Sign Data](https://github.com/quan-to/remote-signer/wiki/Sign_data)
+* [Sign Data](https://github.com/quan-to/remote-signer/wiki/Signing-Data)
 * [Verifying Signatures](https://github.com/quan-to/remote-signer/wiki/Verifying_Signatures)
 * [Encrypt Data](https://github.com/quan-to/remote-signer/wiki/Encrypting-Data)
 * [Decrypt Data](https://github.com/quan-to/remote-signer/wiki/Decrypting-Data)
