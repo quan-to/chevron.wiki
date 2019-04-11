@@ -8,7 +8,7 @@
 * [Sign Data](https://github.com/quan-to/remote-signer/wiki/Sign_data)
 * [Verifying Signatures](https://github.com/quan-to/remote-signer/wiki/Verifying_Signatures)
 * [Encrypt Data](https://github.com/quan-to/remote-signer/wiki/Encrypt_data)
-* [Decrypt Data](https://github.com/quan-to/remote-signer/wiki/Decrypt_data)
+* [Decrypt Data](https://github.com/quan-to/remote-signer/wiki/Decrypting-Data)
 
 ## Advanced
 
