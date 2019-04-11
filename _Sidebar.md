@@ -7,7 +7,7 @@
 * [Unlocking Private Key](https://github.com/quan-to/remote-signer/wiki/Unlock_private_key)
 * [Sign Data](https://github.com/quan-to/remote-signer/wiki/Sign_data)
 * [Verifying Signatures](https://github.com/quan-to/remote-signer/wiki/Verifying_Signatures)
-* [Encrypt Data](https://github.com/quan-to/remote-signer/wiki/Encrypt_data)
+* [Encrypt Data](https://github.com/quan-to/remote-signer/wiki/Encrypting-Data)
 * [Decrypt Data](https://github.com/quan-to/remote-signer/wiki/Decrypting-Data)
 
 ## Advanced
