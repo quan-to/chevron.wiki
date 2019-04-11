@@ -3,8 +3,8 @@
 
 * [Getting Started](https://github.com/quan-to/remote-signer/wiki)
 * [Creating a GPG Key](https://github.com/quan-to/remote-signer/wiki/Creating-GPG-keys)
-* [Setting Up Keys](https://github.com/quan-to/remote-signer/wiki/SettingUp_keys)
-* [Unlocking Private Key](https://github.com/quan-to/remote-signer/wiki/Unlock_private_key)
+* [Setting Up Keys](https://github.com/quan-to/remote-signer/wiki/SettingUp-keys)
+* [Unlocking Private Key](https://github.com/quan-to/remote-signer/wiki/Unlock-private-key)
 * [Sign Data](https://github.com/quan-to/remote-signer/wiki/Signing-Data)
 * [Verifying Signatures](https://github.com/quan-to/remote-signer/wiki/Verifying-Signatures)
 * [Encrypt Data](https://github.com/quan-to/remote-signer/wiki/Encrypting-Data)
@@ -14,7 +14,7 @@
 
 * [Building](https://github.com/quan-to/remote-signer/wiki/Building)
 * [Cluster Mode](https://github.com/quan-to/remote-signer/wiki/Cluster-Mode)
-* [Quanto Agent](https://github.com/quan-to/remote-signer/wiki/Quanto_Agent)
+* [Quanto Agent](https://github.com/quan-to/remote-signer/wiki/Quanto-Agent)
 * [Vault Backend](https://github.com/quan-to/remote-signer/wiki/Hashicorp-Vault-Key-Backend)
 * [Contributing](https://github.com/quan-to/remote-signer/wiki/Contributing)
 
