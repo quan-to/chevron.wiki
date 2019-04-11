@@ -16,3 +16,6 @@ You can also use the `/keyRing/addPrivateKey` endpoint to add keys:
 ```
 
 The `Password` field is optional, but if provided, the key will automatically unlock everytime remote-signer starts. Notice that it will store the password as *plain text* in the disk with the default settings. For secure storage we recommend using a Hashicorp Vault Key Backend.
+
+The `SaveToDisk` parameter tells the server to save that private key in the default key backend.
+
