@@ -18,5 +18,5 @@
 * [Cluster Mode](https://github.com/quan-to/remote-signer/wiki/Cluster-Mode)
 * [Quanto Agent](https://github.com/quan-to/remote-signer/wiki/Quanto-Agent)
 * [Vault Backend](https://github.com/quan-to/remote-signer/wiki/Hashicorp-Vault-Key-Backend)
-* [Running on Kubernetes](https://github.com/quan-to/remote-signer/wiki/Kubernetes)
+* [Running on Kubernetes](https://github.com/quan-to/remote-signer/wiki/Running-on-Kubernetes)
 * [Contributing](https://github.com/quan-to/remote-signer/wiki/Contributing)
