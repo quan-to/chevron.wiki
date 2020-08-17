@@ -1,4 +1,4 @@
-![Logo](https://raw.githubusercontent.com/quan-to/remote-signer/develop/logo/chevron-256.png)
+![Logo](https://raw.githubusercontent.com/quan-to/remote-signer/develop/assets/logo/chevron-256.png)
 ## Basics
 
 * [Getting Started](https://github.com/quan-to/remote-signer/wiki)
