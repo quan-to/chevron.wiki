@@ -3,7 +3,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: remote-signer
-  namespace: default
+  namespace: openbanking
 spec:
   minReadySeconds: 2
   progressDeadlineSeconds: 600
