@@ -32,6 +32,8 @@ spec:
           value: "true"
         - name: SKS_SERVER
           value: https://keyserver.ubuntu.com
+        - name: LOG_FORMAT
+          value: json
         image: quantocommons/remote-signer:latest
         imagePullPolicy: Always
         livenessProbe:
