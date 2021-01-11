@@ -10,13 +10,16 @@
 * [Encrypt Data](https://github.com/quan-to/remote-signer/wiki/Encrypting-Data)
 * [Decrypt Data](https://github.com/quan-to/remote-signer/wiki/Decrypting-Data)
 
+## Operation Modes
+
+* [Agent](https://github.com/quan-to/remote-signer/wiki/Quanto-Agent)
+* [Cluster](https://github.com/quan-to/remote-signer/wiki/Cluster-Mode)
+
 ## Advanced
 
 * [Building](https://github.com/quan-to/remote-signer/wiki/Building)
 * [Binary Builds](https://github.com/quan-to/chevron/wiki/Binary-Builds)
 * [Docker](https://github.com/quan-to/chevron/wiki/Docker)
-* [Cluster Mode](https://github.com/quan-to/remote-signer/wiki/Cluster-Mode)
-* [Quanto Agent](https://github.com/quan-to/remote-signer/wiki/Quanto-Agent)
 * [Vault Backend](https://github.com/quan-to/remote-signer/wiki/Hashicorp-Vault-Key-Backend)
 * [Running on Kubernetes](https://github.com/quan-to/remote-signer/wiki/Running-on-Kubernetes)
 * [Contributing](https://github.com/quan-to/remote-signer/wiki/Contributing)
