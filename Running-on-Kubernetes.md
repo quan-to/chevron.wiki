@@ -1,6 +1,6 @@
 # Sample deployment
 
-This a WIP tutorial how to start a remote-signer instance inside a kubernetes cluster. This is a simple tutorial how to run remote-signer as a single-instance with private keys inside kubernetes secrets.
+This a WIP tutorial how to start a remote-signer instance inside a kubernetes cluster. This is a simple tutorial how to run remote-signer as a single-instance with private keys inside kubernetes secrets. You might also want to check [Cluster Mode](https://github.com/quan-to/chevron/wiki/Cluster-Mode) for extended configuration.
 
 ## Creating secrets with private key
 
