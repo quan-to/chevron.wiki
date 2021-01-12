@@ -10,6 +10,7 @@ There are two options for running remote-signer as a single-key mode:
    * [Windows](https://github.com/quan-to/chevron/wiki/Single-Key-Mode#22-standalone-binary-windows)
    * [MacOSX](https://github.com/quan-to/chevron/wiki/Single-Key-Mode#23-standalone-binary-macosx)
 
+If you're willing to use remote-signer in single key mode, you might also want to take a look into [Agent Mode](https://github.com/quan-to/chevron/wiki/Quanto-Agent) which works great together with single key mode.
 
 ## 1. Docker
 
