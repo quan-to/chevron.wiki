@@ -1,7 +1,7 @@
 Remote Signer Cluster Mode
 ==========================
 
-Remote Signer supports a cluster mode when running inside kubernetes that enables secure password sharing between all nodes, in a way that even if the private key is unlocked in a specific node, it will be available for other trusted nodes.
+Remote Signer supports a cluster mode when running inside kubernetes that enables secure password sharing between all nodes, in a way that even if the private key is unlocked in a specific node, it will be available for other trusted nodes. To see more details how to configure Remote Signer as a pod, check [Running in Kubernetes](https://github.com/quan-to/chevron/wiki/Running-on-Kubernetes)
 
 The node trust source is a common GPG Key that is shared between the nodes. The GPG key is specified by the following environment variables:
 
@@ -41,3 +41,45 @@ INFO| Kubernetes     | Received 12 passwords from 3 pods. Triggering Local Unloc
 INFO| SecretsManager | Unlocking key 6EFF0C82BE03FFD9
 ...
 ```
+
+
+## Distributed GPG public key store
+
+For distributing the GPG Public Key store (which is used in validations) you should use a database connection for that and or a caching layer.
+
+The available databases:
+
+* `postgres`
+  * `ENABLE_DATABASE` => `true`
+  * `DATABASE_DIALECT` => `postgres`
+  * `CONNECTION_STRING` => `postgres://postgres:123456@localhost:5432/postgres?sslmode=disable&search_path=remote_signer`
+  * `DATABASE_TOKEN_MANAGER` => `true` (needs a caching layer)
+  * `DATABASE_AUTH_MANAGER` => `true` (needs a caching layer)
+* `rethinkdb` **DEPRECATED**
+  * `ENABLE_DATABASE` => `true`
+  * `DATABASE_DIALECT` => `postgres`
+  * `RETHINKDB_HOST` => `localhost`
+  * `RETHINKDB_PORT` => `28015`
+  * `RETHINKDB_USERNAME` => `admin`
+  * `RETHINKDB_PASSWORD` => ``
+  * `DATABASE_TOKEN_MANAGER` => `true`
+  * `DATABASE_AUTH_MANAGER` => `true`
+
+The available caching layers:
+
+* `redis`
+  * `REDIS_ENABLE` => `true`
+  * `REDIS_TLS_ENABLED` => `true` if needs to use TLS auth, `false` otherwise
+  * `REDIS_HOST` => `localhost:6379`
+  * `REDIS_USER` => If need auth, this is username. Empty otherwise
+  * `REDIS_PASS` => If need auth, this is password. Empty otherwise
+  * `REDIS_MAX_LOCAL_TTL` => Local in-memory cache (inside remote signer) max Time to live. `5m`
+  * `REDIS_MAX_LOCAL_OBJECTS` => Local in-memory cache (inside remote signer) max number of objects. `100` 
+  * `REDIS_CLUSTER_MODE` => `true` if the redis instance is running cluster mode (e.g. AWS ElasticCache). `false` otherwise.
+
+## Other functions
+
+Besides these functions, it might be good to take a look into these features:
+
+* [Vault Private Key Backend](https://github.com/quan-to/chevron/wiki/Hashicorp-Vault-Key-Backend)
+* [Running in Kubernetes](https://github.com/quan-to/chevron/wiki/Running-on-Kubernetes)
