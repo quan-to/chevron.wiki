@@ -2,6 +2,8 @@
 
 The agent mode is a simple way to do signed POST requests without requiring changes on your code side. It act's by creating a proxy that signs and forwards anything you send to it.
 
+Quanto Agent is highly recommend when using remote-signer in [single-key mode](https://github.com/quan-to/chevron/wiki/Single-Key-Mode)
+
 ## Running Remote Signer with agent enabled
 
 The remote-signer agent is enabled by default, but to function correctly some parameters should be specified:
