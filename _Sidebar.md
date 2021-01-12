@@ -12,6 +12,7 @@
 
 ## Operation Modes
 
+* [Single Key](https://github.com/quan-to/remote-signer/wiki/Single-Key-Mode)
 * [Agent](https://github.com/quan-to/remote-signer/wiki/Quanto-Agent)
 * [Cluster](https://github.com/quan-to/remote-signer/wiki/Cluster-Mode)
 
