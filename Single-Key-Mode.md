@@ -90,18 +90,19 @@ export SINGLE_KEY_PASSWORD=123456
 
 ### 2.2 Standalone Binary (Windows)
 
-On windows you should download the zip file [chevron-server-windows-amd64.zip](https://github.com/quan-to/chevron/releases/download/v1.4.0/chevron-server-windows-amd64.exe.zip)
+**Compatible only with latest versions of Windows Server and Windows 10**
+
+On windows you should download the zip file [chevron-server-windows-amd64.zip](https://github.com/quan-to/chevron/releases/download/v1.4.0/chevron-server-windows-amd64.exe.zip).
 
 Extract the zip file and then open a powershell in the same folder and run:
 
 ```powershell
-$env:LOG_FORMAT='json'
 $env:AGENT_BYPASS_LOGIN='true'
 $env:AGENT_KEY_FINGERPRINT='DEADBEEF'
 $env:MODE='single_key'
 $env:SINGLE_KEY_PATH='C:\Users\user\keys\DEADBEEF.key'
 $env:SINGLE_KEY_PASSWORD='123456'
-.\chevron-server-linux-amd64.exe
+.\chevron-server-windows-amd64.exe
 ```
 
 ### 2.3 Standalone Binary (MacOSX)
